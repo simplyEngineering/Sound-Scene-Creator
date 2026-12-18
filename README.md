@@ -7,4 +7,4 @@ Inspired by its effectiveness but recognising that it's largely irrelevant to th
 
 To that end I designed and built a proof-of-concept test setup named 'SOUND-SCENE-CREATOR', the technical content of which is described further here.  
 
-Moor broadly, other aspects of the project including my interaction with 'NHS Innovation', hospital clinicians and 3rd parties are described in the Wiki.
+More broadly, other aspects of the project including my interaction with 'NHS Innovation', hospital clinicians and 3rd parties are described in the Wiki.
