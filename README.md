@@ -1,5 +1,6 @@
 # Sound-Scene-Creator
-A digital immersive-sound facility as a potential pain management aid - an alternative to VR for blind and sight-impaired patients. 
+A digital immersive-sound facility as a potential pain management aid - both an alternative to VR for blind and sight-impaired patients
+and at lower cost than 'traditional' VR. 
 
 My interest in this area arose because of recent experiences as a patient at Torbay and South Devon NHS Trust (TSDFT).
 
