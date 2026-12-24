@@ -1,0 +1,89 @@
+@font-face 
+{
+  font-family: Kavan; /* set name */
+  src: url(Kavivanar-Regular.ttf); /* url of the font */
+}
+@font-face 
+{
+  font-family: Inter; /* set name */
+  src: url(Inter-VariableFont_opsz,wght.ttf); /* url of the font */
+}
+
+h2{color:darkslateblue;
+font-family: Inter;
+font-weight:500;}
+h1{color:darkslateblue;
+font-family: Inter;
+font-weight:500;}
+h3{color:darkslateblue;
+font-family: Inter;
+font-weight:500;}
+body
+{
+    text-align: justify;
+    background-color:powderblue;
+    font-family: Kavan;
+    font-size: 1.5vw;
+    margin:auto;
+    padding:0;
+    width:70%;
+    line-height: 1.8;
+}
+img
+{
+    width:100%;
+}
+
+@media (max-width: 600px) 
+{
+.cols
+{
+    columns: 1;
+    column-gap: 5%;
+    font-size:3.0vw;
+}
+h3{ font-size: 3vw;line-height:normal}
+h2{font-size:3.5vw;line-height:normal}
+h1{font-size: 4vw;line-height:normal;}
+.hi1
+{
+   font-size:2.5vw;
+   line-height: 1.8;
+   width: 90%;
+   margin: auto;
+   background-color: antiquewhite;
+   padding:0.5rem;
+}
+}
+
+
+@media (min-width: 601px) 
+{
+.cols
+{
+    columns: 2;
+    column-gap: 5%;
+    font-size:clamp(12px,2.0vw,16px);
+}
+
+h3{ font-size: clamp(16px,2.0vw,20px);line-height:normal;}
+h2{font-size:clamp(20px,2.0vw,24px);line-height:normal;}
+h1{font-size: clamp(24px,3.0vw,30px);line-height:normal;}
+.hi1
+{
+   font-size:clamp(12px,1.5vw,16px);
+   line-height: 1.8;
+   width: 90%;
+   margin: auto;
+   background-color: antiquewhite;
+   padding:0.5rem;
+}
+}
+footer{
+    margin-top: 50px;
+    font-family: Inter;
+}
+.indent{
+    margin-left:10%;
+    margin-right:10%;
+}
