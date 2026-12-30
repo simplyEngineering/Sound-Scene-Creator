@@ -1,4 +1,4 @@
-Sound-Scene-Creator (SSC)
+<h1>Sound-Scene-Creator (SSC)</h1>
 
 A digital immersive-sound facility as a potential pain management aid - both an alternative to VR for blind and sight-impaired patients and at lower cost than 'traditional' VR.
 
